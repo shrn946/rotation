@@ -1,0 +1,36 @@
+#pd-images-list {
+    margin-top: 15px;
+    padding: 0;
+}
+
+#pd-images-list li {
+    list-style: none;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+#pd-images-list img.pd-preview {
+    width: 80px;       /* fixed width */
+    height: 80px;      /* fixed height */
+    object-fit: cover; /* crops instead of squishing */
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+}
+
+#pd-images-list code {
+    background: #eee;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+#pd-images-list .button {
+    margin-left: 5px;
+}
